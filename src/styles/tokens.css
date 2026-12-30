@@ -1,0 +1,155 @@
+/* =========================================================
+   LAYER 1: PRIMITIVE TOKENS
+   ========================================================= */
+:root {
+  /* Neutrals (Warm Stone) */
+  --stone-50: #F9F8F6;
+  --stone-100: #F2F0EC;
+  --stone-200: #E4E0D8;
+  --stone-300: #CFC9BE;
+  --stone-500: #78716C;
+  --stone-600: #57534E;
+  --stone-800: #292724;
+  --stone-900: #1C1B18;
+  --stone-950: #141311;
+  --white: #FFFFFF;
+
+  /* Brand Core (Deep Forest Green) */
+  --forest-50: #ECFDF3;
+  --forest-200: #A7F3D0;
+  --forest-500: #22C55E;
+  --forest-700: #15803D;
+  --forest-800: #14532D;
+  --forest-900: #0F3F22;
+
+  /* Single Accent (Warm Terracotta) */
+  --terracotta-50: #FFF7ED;
+  --terracotta-400: #FB923C;
+  --terracotta-700: #C2410C;
+  --terracotta-800: #9A3412;
+
+  /* Functional Status */
+  --amber-50: #FFFBEB;
+  --amber-700: #B45309;
+  --red-50: #FEF2F2;
+  --red-700: #B91C1C;
+  --red-400: #F87171;
+  --blue-50: #EFF6FF;
+  --blue-700: #1D4ED8;
+
+  /* Typography */
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  /* Spacing Scale (4px base) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* Border Radius Hierarchy */
+  --radius-sm: 6px;     /* Input, button, badge */
+  --radius-md: 10px;    /* Card, table container, code block */
+  --radius-lg: 16px;    /* Chat widget shell, modal, chat bubble */
+  --radius-full: 9999px;/* Avatar & floating launcher button saja */
+
+  /* Shadows (Hanya untuk lapisan melayang) */
+  --shadow-none: none;
+  --shadow-float: 0 12px 32px -8px rgba(28, 27, 24, 0.14), 0 4px 12px -4px rgba(28, 27, 24, 0.08);
+  --shadow-popover: 0 6px 16px -4px rgba(28, 27, 24, 0.12);
+
+  /* Motion */
+  --duration-fast: 150ms;
+  --duration-normal: 220ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+}
+
+/* =========================================================
+   LAYER 2: SEMANTIC TOKENS (LIGHT MODE DEFAULT)
+   ========================================================= */
+:root {
+  --bg-canvas: var(--stone-50);
+  --bg-surface: var(--white);
+  --bg-subtle: var(--stone-100);
+  --border-default: var(--stone-200);
+  --border-strong: var(--stone-300);
+
+  --text-primary: var(--stone-900);    /* Kontras vs #F9F8F6: 16.4:1 */
+  --text-secondary: var(--stone-600);  /* Kontras vs #FFFFFF: 7.3:1 */
+  --text-muted: var(--stone-500);      /* Kontras vs #FFFFFF: 4.8:1 (Lulus WCAG AA) */
+  --text-inverse: var(--white);
+
+  --brand-primary: var(--forest-800);  /* Kontras teks putih: 9.5:1 */
+  --brand-primary-hover: var(--forest-900);
+  --brand-soft: var(--forest-50);
+
+  --accent-primary: var(--terracotta-700); /* Kontras teks putih: 5.1:1 */
+  --accent-hover: var(--terracotta-800);
+  --accent-soft: var(--terracotta-50);
+
+  --status-ready-bg: var(--forest-50);
+  --status-ready-text: var(--forest-700);
+  --status-indexing-bg: var(--amber-50);
+  --status-indexing-text: var(--amber-700);
+  --status-failed-bg: var(--red-50);
+  --status-failed-text: var(--red-700);
+
+  --focus-ring: var(--forest-800);
+}
+
+/* =========================================================
+   LAYER 2: SEMANTIC TOKENS (DARK MODE)
+   ========================================================= */
+[data-theme="dark"] {
+  --bg-canvas: var(--stone-950);
+  --bg-surface: #1E1D1A;
+  --bg-subtle: var(--stone-800);
+  --border-default: #33302B;
+  --border-strong: #4A453E;
+
+  --text-primary: #F4F2EE;             /* Kontras vs #1E1D1A: 15.1:1 */
+  --text-secondary: #C7C2BA;           /* Kontras vs #1E1D1A: 9.4:1 */
+  --text-muted: #9C968D;               /* Kontras vs #1E1D1A: 5.6:1 */
+  --text-inverse: var(--stone-950);
+
+  --brand-primary: var(--forest-500);  /* Kontras teks gelap: 8.6:1 */
+  --brand-primary-hover: #4ADE80;
+  --brand-soft: rgba(34, 197, 94, 0.14);
+
+  --accent-primary: var(--terracotta-400);
+  --accent-hover: #FDBA74;
+  --accent-soft: rgba(251, 146, 60, 0.14);
+
+  --status-ready-bg: rgba(34, 197, 94, 0.14);
+  --status-ready-text: #86EFAC;
+  --status-indexing-bg: rgba(245, 158, 11, 0.14);
+  --status-indexing-text: #FCD34D;
+  --status-failed-bg: rgba(248, 113, 113, 0.14);
+  --status-failed-text: #FCA5A5;
+
+  --focus-ring: var(--forest-500);
+}
+
+/* =========================================================
+   LAYER 3: COMPONENT TOKENS
+   ========================================================= */
+:root {
+  /* Buttons */
+  --btn-primary-bg: var(--brand-primary);
+  --btn-primary-bg-hover: var(--brand-primary-hover);
+  --btn-primary-text: var(--text-inverse);
+
+  /* Widget (Dapat di-override secara dinamis oleh warna pilihan admin) */
+  --widget-accent: var(--brand-primary);
+  --widget-accent-text: var(--text-inverse);
+  --widget-shell-bg: var(--bg-surface);
+  --widget-bubble-bot-bg: var(--bg-subtle);
+  --widget-bubble-bot-text: var(--text-primary);
+  --widget-bubble-user-bg: var(--widget-accent);
+  --widget-bubble-user-text: var(--widget-accent-text);
+}
