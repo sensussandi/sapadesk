@@ -47,7 +47,8 @@
     "#sapadesk-panel.open{display:block;animation:sapadesk-in .18s ease}" +
     "#sapadesk-panel iframe{width:100%;height:100%;border:0;display:block;background:#fff}" +
     "@keyframes sapadesk-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}" +
-    "@media (max-width:640px){#sapadesk-panel{right:0;bottom:0;width:100%;max-width:none;height:85dvh;max-height:85dvh;border-radius:16px 16px 0 0}#sapadesk-panel.open+#sapadesk-launcher{display:none}}";
+    "@media (max-width:640px){#sapadesk-panel{right:0;bottom:0;width:100%;max-width:none;height:85dvh;max-height:85dvh;border-radius:16px 16px 0 0}#sapadesk-panel.open+#sapadesk-launcher{display:none}}" +
+    "@media (prefers-reduced-motion:reduce){#sapadesk-panel.open{animation:none}#sapadesk-launcher{transition:none}}";
 
   function setOpen(next) {
     isOpen = next;

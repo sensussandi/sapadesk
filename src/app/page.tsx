@@ -131,23 +131,10 @@ export default function LandingPage() {
       </header>
 
       <main id="konten-utama" className="flex-1">
-        <section className="relative overflow-hidden">
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute -right-24 top-[-140px] h-[340px] w-[340px] rounded-full opacity-70 blur-3xl"
-            style={{ backgroundColor: "var(--accent-soft)" }}
-          />
-          <div className="relative mx-auto grid w-full max-w-6xl gap-10 px-4 pb-14 pt-10 sm:px-6 sm:pt-14 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:items-center lg:gap-14 lg:pb-20 lg:pt-20">
+        <section>
+          <div className="mx-auto grid w-full max-w-6xl gap-10 px-4 pb-14 pt-10 sm:px-6 sm:pt-14 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:items-center lg:gap-14 lg:pb-20 lg:pt-20">
             <div>
-              <p className="inline-flex items-center gap-2 rounded-full border border-line bg-surface px-3 py-1 text-xs font-medium text-ink-secondary">
-                <span
-                  className="h-1.5 w-1.5 rounded-full"
-                  style={{ backgroundColor: "var(--accent-primary)" }}
-                  aria-hidden="true"
-                />
-                Demo publik SapaDesk dengan data Kopi Senja Roastery
-              </p>
-              <h1 className="mt-5 text-[32px] font-bold leading-[1.14] tracking-tight text-ink sm:text-[44px] lg:text-[52px]">
+              <h1 className="text-[32px] font-bold leading-[1.14] tracking-tight text-ink sm:text-[44px] lg:text-[52px]">
                 Asisten chat pelanggan berbasis dokumen bisnis, siap dipasang lewat{" "}
                 <span className="underline decoration-[var(--accent-primary)] decoration-[3px] underline-offset-[6px]">
                   satu baris kode
@@ -155,9 +142,10 @@ export default function LandingPage() {
                 .
               </h1>
               <p className="mt-5 max-w-xl text-[16px] leading-relaxed text-ink-secondary sm:text-[17px]">
-                SapaDesk menjawab pertanyaan pengunjung dari FAQ dan dokumen toko Anda,
-                menyebutkan sumber jawabannya, dan mengaku jujur saat datanya belum tersedia.
-                Coba langsung di halaman ini, lalu buka Admin Sandbox untuk menambah data baru.
+                Demo publik ini memakai data Kopi Senja Roastery. SapaDesk menjawab pertanyaan
+                pengunjung dari FAQ dan dokumen toko Anda, menyebutkan sumber jawabannya, dan
+                mengaku jujur saat datanya belum tersedia. Coba langsung di halaman ini, lalu
+                buka Admin Sandbox untuk menambah data baru.
               </p>
 
               <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:items-center">
@@ -194,12 +182,7 @@ export default function LandingPage() {
 
             <figure className="card relative overflow-hidden shadow-float">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-line px-4 py-3 sm:px-5">
-                <span className="flex items-center gap-2 text-xs font-medium text-ink-secondary">
-                  <span
-                    className="h-2 w-2 rounded-full"
-                    style={{ backgroundColor: "var(--brand-primary)" }}
-                    aria-hidden="true"
-                  />
+                <span className="text-xs font-medium text-ink-secondary">
                   Contoh jawaban dari data Kopi Senja
                 </span>
                 <span className="badge badge-ready">Sumber dikutip</span>
@@ -245,7 +228,7 @@ export default function LandingPage() {
           className="mx-auto w-full max-w-6xl px-4 pb-16 sm:px-6 lg:pb-20"
         >
           <div className="max-w-2xl">
-            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-ink-muted">
+            <p className="text-xs font-medium text-ink-muted">
               Alur uji 3 langkah
             </p>
             <h2
@@ -365,16 +348,8 @@ export default function LandingPage() {
               </div>
 
               <div className="overflow-hidden rounded-lg border border-line bg-surface shadow-float">
-                <div className="flex items-center gap-2 border-b border-line bg-subtle px-3 py-2">
-                  <span className="flex gap-1.5" aria-hidden="true">
-                    <span className="h-2 w-2 rounded-full bg-[var(--border-strong)]" />
-                    <span className="h-2 w-2 rounded-full bg-[var(--border-strong)]" />
-                    <span className="h-2 w-2 rounded-full bg-[var(--border-strong)]" />
-                  </span>
-                  <span className="mx-auto rounded-full border border-line bg-surface px-2.5 py-0.5 text-[10px] font-medium text-ink-muted">
-                    Pratinjau halaman toko
-                  </span>
-                  <span className="w-8 shrink-0" aria-hidden="true" />
+                <div className="border-b border-line bg-subtle px-4 py-2 text-[11px] font-medium text-ink-muted">
+                  Pratinjau halaman toko
                 </div>
 
                 <div className="flex items-center justify-between gap-3 border-b border-line px-4 py-3">
@@ -382,9 +357,7 @@ export default function LandingPage() {
                     <p className="text-[15px] font-bold leading-none tracking-tight text-ink">
                       Kopi Senja
                     </p>
-                    <p className="mt-1 text-[9px] font-semibold uppercase tracking-[0.22em] text-ink-muted">
-                      Roastery
-                    </p>
+                    <p className="mt-1 text-[10px] font-medium text-ink-muted">Roastery</p>
                   </div>
                   <div
                     className="hidden items-center gap-3 text-[11px] font-medium text-ink-secondary sm:flex"
@@ -403,7 +376,7 @@ export default function LandingPage() {
                       "linear-gradient(135deg, var(--bg-subtle) 0%, var(--accent-soft) 100%)",
                   }}
                 >
-                  <p className="text-[10px] font-semibold uppercase tracking-[0.18em] text-ink-muted">
+                  <p className="text-[10px] font-medium text-ink-muted">
                     Braga, Kemang, Kaliurang
                   </p>
                   <p className="mt-2 max-w-[26ch] text-[20px] font-semibold leading-[1.25] tracking-tight text-ink">
@@ -454,7 +427,7 @@ export default function LandingPage() {
         <section aria-labelledby="facts-heading" className="border-t border-line">
           <div className="mx-auto w-full max-w-6xl px-4 py-14 sm:px-6 lg:py-20">
             <div className="max-w-2xl">
-              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-ink-muted">
+              <p className="text-xs font-medium text-ink-muted">
                 Yang bisa diperiksa
               </p>
               <h2
@@ -530,7 +503,7 @@ export default function LandingPage() {
         >
           <div className="card p-6 sm:p-8 lg:flex lg:items-center lg:justify-between lg:gap-10">
             <div className="max-w-2xl">
-              <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-ink-muted">
+              <p className="flex items-center gap-2 text-xs font-medium text-ink-muted">
                 <ArrowCounterClockwise size={15} weight="regular" aria-hidden="true" />
                 Mode sandbox
               </p>
